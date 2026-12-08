@@ -12,12 +12,12 @@
       --bg:       #0a0c10;
       --surface:  #111318;
       --border:   #1e2330;
-      --green:    #00e5a0;
-      --green-dim:#00b37a;
+      --green:    #ff3b5c;
+      --green-dim:#c42a45;
       --amber:    #ffb340;
       --text:     #d4dbe8;
       --muted:    #6b7591;
-      --danger:   #ff4d6a;
+      --danger:   #ffffff;
       --mono:     'JetBrains Mono', monospace;
       --sans:     'Inter', sans-serif;
     }
@@ -43,8 +43,8 @@
         0deg,
         transparent,
         transparent 2px,
-        rgba(0,229,160,.015) 2px,
-        rgba(0,229,160,.015) 4px
+        rgba(255,59,92,.015) 2px,
+        rgba(255,59,92,.015) 4px
       );
       pointer-events: none;
       z-index: 9999;
@@ -118,8 +118,8 @@
       font-family: var(--mono);
       font-size: .75rem;
       color: var(--green);
-      background: rgba(0,229,160,.07);
-      border: 1px solid rgba(0,229,160,.25);
+      background: rgba(255,59,92,.07);
+      border: 1px solid rgba(255,59,92,.25);
       display: inline-flex;
       align-items: center;
       gap: .5rem;
@@ -174,13 +174,13 @@
       background: var(--green);
       color: #000;
     }
-    .btn-primary:hover { background: #00ffb3; }
+    .btn-primary:hover { background: #ff6b82; }
     .btn-outline {
       background: transparent;
       color: var(--green);
       border: 1px solid var(--green);
     }
-    .btn-outline:hover { background: rgba(0,229,160,.08); }
+    .btn-outline:hover { background: rgba(255,59,92,.08); }
 
     /* terminal card on hero */
     .hero-terminal {
@@ -361,13 +361,13 @@
       opacity: 0;
       transition: opacity .2s;
     }
-    .project-card:hover { border-color: rgba(0,229,160,.4); transform: translateY(-2px); }
+    .project-card:hover { border-color: rgba(255,59,92,.4); transform: translateY(-2px); }
     .project-card:hover::before { opacity: 1; }
     .project-card-header { display: flex; justify-content: space-between; align-items: flex-start; }
     .project-icon {
       width: 36px; height: 36px;
-      background: rgba(0,229,160,.1);
-      border: 1px solid rgba(0,229,160,.2);
+      background: rgba(255,59,92,.1);
+      border: 1px solid rgba(255,59,92,.2);
       border-radius: 4px;
       display: flex; align-items: center; justify-content: center;
       font-size: 1rem;
@@ -395,8 +395,8 @@
       font-family: var(--mono);
       font-size: .68rem;
       padding: .2rem .5rem;
-      background: rgba(0,229,160,.06);
-      border: 1px solid rgba(0,229,160,.15);
+      background: rgba(255,59,92,.06);
+      border: 1px solid rgba(255,59,92,.15);
       color: var(--green-dim);
       border-radius: 2px;
     }
@@ -417,7 +417,7 @@
       gap: .8rem;
       transition: border-color .2s;
     }
-    .lab-item:hover { border-color: rgba(0,229,160,.3); }
+    .lab-item:hover { border-color: rgba(255,59,92,.3); }
     .lab-dot {
       width: 8px; height: 8px;
       border-radius: 50%;
@@ -592,7 +592,7 @@
         <div class="edu-title">Higher Secondary — Computer Science</div>
         <div class="edu-org">GOVT HSS, Karupadanna · Thrissur, Kerala</div>
       </div>
-           <div class="certs-row">
+      <div class="certs-row">
         <div class="cert-badge">IBM Cybersecurity Analyst</div>
         <div class="cert-badge">CECSA1IN · Dec 2025</div>
         <div class="cert-badge">Cisco · Introduction to Cybersecurity</div>
@@ -702,8 +702,8 @@
       </div>
       <div class="project-name">Active Directory Domain Takeover Lab</div>
       <div class="project-desc">
-        Interactive walkthrough of a complete Active Directory domain compromise chain. 6 phases from 
-        unauthenticated SMB enumeration through DCSync and Golden Ticket forgery. Includes command 
+        Interactive walkthrough of a complete Active Directory domain compromise chain. 6 phases from
+        unauthenticated SMB enumeration through DCSync and Golden Ticket forgery. Includes command
         snippets for Kerberoasting, Pass-the-Hash, lateral movement, and defensive hardening strategies.
       </div>
       <div class="project-tags">
